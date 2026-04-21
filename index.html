@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷 · AI 训练场</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="mine-counter" id="mine-counter">💣 99</div>
+            <div style="display: flex; gap: 12px;">
+
+                <button class="reset-btn" id="reset-btn">😊 新一局</button>
+                <button class="ai-btn" id="ai-btn">🤖 AI 托管</button>
+
+            </div>
+        </div>
+        <div class="board-wrapper">
+            <div class="board" id="board"></div>
+        </div>
+        <div class="footer">
+            <div class="status" id="status">▶ 点击格子开始</div>
+        </div>
+        <!-- 在 .footer 之后，.game-container 结束之前添加 -->
+        <div class="stats-panel">
+            <div class="stats-control">
+                <label for="rounds-input">自动对局:</label>
+                <input type="number" id="rounds-input" min="1" max="1000" value="10">
+                <button id="auto-start-btn">▶ 开始</button>
+                <button id="auto-stop-btn" style="display:none;">⏹ 停止</button>
+            </div>
+            <div class="stats-result">
+                <span>已完成: <span id="rounds-done">0</span></span>
+                <span>胜利: <span id="wins-count">0</span></span>
+                <span>胜率: <span id="win-rate">0.0%</span></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
